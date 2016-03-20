@@ -4,6 +4,7 @@
 ##Implementation
 ###What we change?
     // 这里总结一下主要有哪些改动
+    为了添加新的饮料，在BeverageProducer的switch语句中加了一个case: "decaf mocha",并在此case中实例化了order。然后写了相应的单元测试并通过。
 ###Design Pattern
 ####Decorator Pattern
     BeverageWithIngredient是一个Decorator，Ginger, Milk, Jasmine, WhipCream, Chocolate 是继承自BeverageWithIngredient的concerete decorator。
