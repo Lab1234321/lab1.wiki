@@ -8,6 +8,7 @@
     3. 为了添加新的饮料，在BeverageProducer的switch语句中加了一个case: "decaf mocha",并在此case中实例化了order。然后写了相应的单元测试并通过。
     4. 为代码添加注释。使代码便于阅读
     5. 把size数据写到size_label中，并用循环代替if-else这样以后扩展新的size只要更改size_label和对应CoffeeBase和TeaBase中的size_price就可以了
+    6. 新增了BeverageProducerMulti类来增加了对多重订单的支持，与单一订单的BeverageProducer相对应，并在main函数中对订单格式进行判断调用相应的类进行解析。如此便可以很方便地增添新的订单格式，只需新增对应的类并在main函数中对订单格式进行判断即可。
 ###Design Pattern
 ####Decorator Pattern
     BeverageWithIngredient是一个Decorator，Ginger, Milk, Jasmine, WhipCream, Chocolate 是继承自BeverageWithIngredient的concerete decorator。
