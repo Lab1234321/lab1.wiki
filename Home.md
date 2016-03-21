@@ -3,8 +3,11 @@
     see lab1 specification.doc
 ##Implementation
 ###What we change?
-    // 这里总结一下主要有哪些改动
-    为了添加新的饮料，在BeverageProducer的switch语句中加了一个case: "decaf mocha",并在此case中实例化了order。然后写了相应的单元测试并通过。
+    1. 改动了饮料生成方式。进一步简化了main函数，将饮料生成的详细代码放到BeverageProducer中
+    2. 去掉了条件分支语句。将if-else改成switch-case，使代码显得更简洁，添加新功能的时候也更方便
+    3. 为了添加新的饮料，在BeverageProducer的switch语句中加了一个case: "decaf mocha",并在此case中实例化了order。然后写了相应的单元测试并通过。
+    4. 为代码添加注释。使代码便于阅读
+    5. 把size数据写到size_label中，并用循环代替if-else这样以后扩展新的size只要更改size_label和对应CoffeeBase和TeaBase中的size_price就可以了
 ###Design Pattern
 ####Decorator Pattern
     BeverageWithIngredient是一个Decorator，Ginger, Milk, Jasmine, WhipCream, Chocolate 是继承自BeverageWithIngredient的concerete decorator。
